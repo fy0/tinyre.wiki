@@ -1,6 +1,10 @@
 # 更新记录
 from 2012-4-23 **version 0.7.0**
-lasted version 0.7.1
+lasted version 0.7.2
+
+### version 0.7.2 update 2012-4-24
+* 新增:对 | 运算符的支持
+* 新增:对 \D \W \w 的支持
 
 ### version 0.7.1 update 2012-4-23
 * 修正:匹配失败时将正确释放所有内存，不再造成内存泄漏
