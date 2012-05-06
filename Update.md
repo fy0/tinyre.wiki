@@ -1,6 +1,11 @@
 # 更新记录
 from 2012-4-23 **version 0.7.0**
-lasted version 0.7.2
+lasted version 0.7.3
+
+### version 0.7.3 update 2012-5-6
+* 新增:对 [a-z] 语法的支持
+* 新增:对 a{3} 和 a{1,3} 语法的支持
+* 实现 ^ 运算符(匹配文本开头)
 
 ### version 0.7.2 update 2012-4-24
 * 新增:对 | 运算符的支持
