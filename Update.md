@@ -1,6 +1,10 @@
 # 更新记录
 from 2012-4-23 **version 0.7.0**
-lasted version 0.7.3
+lasted version 0.7.4
+
+### version 0.7.4 update 2012-5-8
+* 新增:对 [^abc] 语法的支持
+* 新增:对 (?!abc) 语法的支持
 
 ### version 0.7.3 update 2012-5-6
 * 新增:对 [a-z] 语法的支持
